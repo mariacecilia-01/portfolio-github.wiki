@@ -14,16 +14,16 @@ Atualmente, não possuo um portfólio, o que pode prejudicar minha inserção no
 O projeto tem o intuito da criação de um portfólio profissional digital para mim, exibindo minhas habilidades e capacitações, abrindo novos horizontes no mercado de trabalho na área da tecnologia. Terá sua estrutura desenvolvida utilizando linguagem de marcação (HTML e CSS), com uma interface amigável. Será desenvolvido focando na atualização fácil do conteúdo e na usabilidade.
 
 ## Premissas:
-1. * Disponibilidade de tempo.
-2. * Conhecimento técnico.
-3. * Recursos tecnológicos.
-4. * Acesso a conteúdos e informação.
-5. * Ferramenta de hospedagem
-6. * Sem mudanças significativas no escopo.
+1. Disponibilidade de tempo.
+2. Conhecimento técnico.
+3. Recursos tecnológicos.
+4. Acesso a conteúdos e informação.
+5. Ferramenta de hospedagem
+6. Sem mudanças significativas no escopo.
 
 ## Restrições:
-1. * Prazo.
-2. * Escopo.
+1. Prazo.
+2. Escopo.
 3. Equipe limitada.
 
 ## Stakeholders:
